@@ -2,7 +2,8 @@
 
 An original, dependency-free static website introducing **PERSIVION**, a project by **PerSense AI**.
 
-**Positioning:** Video & AI Pipeline Monitoring and Diagnostics.  
+**Positioning:** PERSIVION — Video & AI Pipeline Monitoring and Diagnostics by PerSense AI.  
+**Tagline:** Sense what changes. Understand what persists.  
 **Product stage:** In development.  
 **Content prepared:** 2026-11-30. This is a preparation date, not a claim of public launch or first commercial use.
 
@@ -12,10 +13,16 @@ An original, dependency-free static website introducing **PERSIVION**, a project
 - `styles.css`: responsive styling, focus states, and reduced-motion support.
 - `app.js`: accessible illustration tabs and mobile navigation; no network calls or persistence.
 - `privacy.html`: factual description of this static site's behavior and external links.
-- `assets/favicon.svg`: original geometric eye illustration created for this page. It is not represented as an approved or registered brand logo.
+- `assets/persivion-emblem.png`: the supplied shared PERSIVION / PerSense AI metallic ribbon-and-eclipse emblem, used for the header and favicon. Its original pixels, proportions, and PNG bytes are unchanged.
 - `sitemap.xml`: URLs for this project's introduction and privacy page.
 
 The illustrations are clearly labeled synthetic concepts. They are not live telemetry, evidence of implemented functionality, or performance claims. Private algorithm source, customer material, employer information, and benchmark claims are not included.
+
+## Brand treatment
+
+The supplied brand reference specifies graphite `#0A0A0C`, cobalt `#0A5BFF`, light blue `#1E8BFF`, and silver `#E6E8ED`. These anchor the page background, text, and accents; supporting neutral shades preserve legibility. The interface uses a system sans-serif font stack because the reference does not name a font family.
+
+The emblem is 1254 × 1254 pixels, 1,300,304 bytes, with SHA256 `9a263b8a1efea140839863a02c948e328b0a0fd85ace2d79c199ca13cc93300e`. CSS scales it proportionally to 64 px on desktop and 56 px on smaller screens; it is not cropped or redrawn.
 
 ## Deployment
 
